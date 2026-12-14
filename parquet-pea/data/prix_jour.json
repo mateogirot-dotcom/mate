@@ -1,64 +1,64 @@
 {
- "genere_le": "2026-12-07 21:48 UTC",
+ "genere_le": "2026-12-14 21:48 UTC",
  "prix": {
   "SPY": {
    "yahoo": {
-    "date": "2026-12-07",
-    "prix": 721.140015
+    "date": "2026-12-14",
+    "prix": 697.429993
    },
    "nasdaq": {
-    "date": "Dec 7, 2026 4:48 PM ET",
-    "prix": 720.69
+    "date": "Dec 14, 2026 4:48 PM ET",
+    "prix": 700.311
    }
   },
   "QQQ": {
    "yahoo": {
-    "date": "2026-12-07",
-    "prix": 644.159973
+    "date": "2026-12-14",
+    "prix": 631.799988
    },
    "nasdaq": {
-    "date": "Dec 7, 2026 4:48 PM ET",
-    "prix": 643.7474
+    "date": "Dec 14, 2026 4:48 PM ET",
+    "prix": 635.089
    }
   },
   "VGK": {
    "yahoo": {
-    "date": "2026-12-07",
-    "prix": 86.860001
+    "date": "2026-12-14",
+    "prix": 83.389999
    },
    "nasdaq": {
-    "date": "Dec 7, 2026 4:48 PM ET",
-    "prix": 86.42
+    "date": "Dec 14, 2026 4:48 PM ET",
+    "prix": 84.5
    }
   },
   "EWQ": {
    "yahoo": {
-    "date": "2026-12-07",
-    "prix": 43.32
+    "date": "2026-12-14",
+    "prix": 41.77
    },
    "nasdaq": {
-    "date": "Dec 7, 2026 4:48 PM ET",
-    "prix": 43.32
+    "date": "Dec 14, 2026 4:48 PM ET",
+    "prix": 41.68
    }
   },
   "EEM": {
    "yahoo": {
-    "date": "2026-12-07",
-    "prix": 58.029999
+    "date": "2026-12-14",
+    "prix": 56.459999
    },
    "nasdaq": {
-    "date": "Dec 7, 2026 4:48 PM ET",
-    "prix": 58.0
+    "date": "Dec 14, 2026 4:48 PM ET",
+    "prix": 56.2189
    }
   },
   "EURUSD": {
    "yahoo": {
-    "date": "2026-12-07",
-    "prix": 1.087429
+    "date": "2026-12-14",
+    "prix": 1.074576
    },
    "bce": {
-    "date": "2026-12-07",
-    "prix": 1.0865
+    "date": "2026-12-14",
+    "prix": 1.0754
    }
   }
  }
