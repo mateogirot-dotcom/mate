@@ -1,64 +1,59 @@
 {
- "genere_le": "2026-12-14 21:48 UTC",
+ "genere_le": "2026-12-21 21:48 UTC",
  "prix": {
   "SPY": {
    "yahoo": {
-    "date": "2026-12-14",
-    "prix": 697.429993
+    "date": "2026-12-21",
+    "prix": 731.47998
    },
-   "nasdaq": {
-    "date": "Dec 14, 2026 4:48 PM ET",
-    "prix": 700.311
+   "source2": {
+    "erreur": "The read operation timed out"
    }
   },
   "QQQ": {
    "yahoo": {
-    "date": "2026-12-14",
-    "prix": 631.799988
+    "date": "2026-12-21",
+    "prix": 677.98999
    },
-   "nasdaq": {
-    "date": "Dec 14, 2026 4:48 PM ET",
-    "prix": 635.089
+   "source2": {
+    "erreur": "The read operation timed out"
    }
   },
   "VGK": {
    "yahoo": {
-    "date": "2026-12-14",
-    "prix": 83.389999
+    "date": "2026-12-21",
+    "prix": 83.540001
    },
-   "nasdaq": {
-    "date": "Dec 14, 2026 4:48 PM ET",
-    "prix": 84.5
+   "source2": {
+    "erreur": "The read operation timed out"
    }
   },
   "EWQ": {
    "yahoo": {
-    "date": "2026-12-14",
-    "prix": 41.77
+    "date": "2026-12-21",
+    "prix": 41.689999
    },
-   "nasdaq": {
-    "date": "Dec 14, 2026 4:48 PM ET",
-    "prix": 41.68
+   "source2": {
+    "erreur": "The read operation timed out"
    }
   },
   "EEM": {
    "yahoo": {
-    "date": "2026-12-14",
-    "prix": 56.459999
+    "date": "2026-12-21",
+    "prix": 57.540001
    },
-   "nasdaq": {
-    "date": "Dec 14, 2026 4:48 PM ET",
-    "prix": 56.2189
+   "source2": {
+    "erreur": "The read operation timed out"
    }
   },
   "EURUSD": {
    "yahoo": {
-    "date": "2026-12-14",
-    "prix": 1.074576
+    "date": "2026-12-21",
+    "prix": 1.070091
    },
    "bce": {
-    "date": "2026-12-14",
-    "prix": 1.0754
+    "date": "2026-12-21",
+    "prix": 1.0707
    }
   }
  }
